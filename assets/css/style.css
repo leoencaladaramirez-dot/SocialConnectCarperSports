@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Helvetica Neue', sans-serif;
+    background-color: #f4f6f9;
+}
+
+.card {
+    color: rgba(255, 255, 255, 0.95);
+    width: 220px;
+    height: 310px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.15);
+    
+    background: #111827; 
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card .img-card {
+    height: 130px;
+    border-radius: 4px;
+    
+    background-image: url("https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?q=80&w=600&auto=format&fit=crop");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.card h6 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.card p {
+    font-size: 0.9rem;
+    margin: 5px 0;
+}
+
+.card button {
+    
+    background: #f97316; 
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-left: 5px;
+}
+
+.card button:hover {
+    background: #ea580c;
+}
+
+.total-section {
+    width: 240px;
+    padding: 35px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #111827;
+}
